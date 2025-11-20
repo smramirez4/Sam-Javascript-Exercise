@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="reg.css">
+</head>
+<body>
+    <div class="container">
+
+        <!-- Left Column -->
+        <div class="left-column">
+            <h1>WELCOME!</h1>
+            <p>9 years. 1 unforgettable night</p>
+            <p>Let's celebrate what you built this year.</p>
+            <p>The referrals you gave. The connections you made. The businesses you helped grow.</p>
+            <p>On February 20, we're gathering to recognize our best members and toast to another year of showing up for each other.</p>
+            <p>Good food. Great company. The recognition you've earned.</p>
+            <p>Fill out the form below. Let's do this.</p>
+            <img src="poster.png" alt="Event Poster">
+        </div>
+
+        <!-- Right Column -->
+        <div class="right-column">
+            <form id="registrationForm">
+
+                <!-- First Row -->
+                <div class="row-fields">
+                    <div class="field">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" name="firstName" placeholder="First Name" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" id="lastName" name="lastName" placeholder="Last Name" required>
+                    </div>
+                </div>
+
+                <!-- Second Row -->
+                <div class="row-fields">
+                    <div class="field">
+                        <label for="contact">Contact Number</label>
+                        <input type="text" id="contact" name="contact" placeholder="09xxxxxxxxx" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="chapter">Chapter</label>
+                        <select id="chapter" name="chapter" required>
+                            <option value="" disabled selected>Select your chapter</option>
+                            <option value="All Star">All Star</option>
+                            <option value="Catalyst">Catalyst</option>
+                            <option value="Dauntless">Dauntless</option>
+                            <option value="Dynamic">Dynamic</option>
+                            <option value="Empire">Empire</option>
+                            <option value="Elite">Elite</option>
+                            <option value="Gear">Gear</option>
+                            <option value="GRit">GRit</option>
+                            <option value="Iconic">Iconic</option>
+                            <option value="RISE">RISE</option>
+                            <option value="Trailblazer">Trailblazer</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Email -->
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+            </form>
+
+            <!-- Payment Guide -->
+            <div class="payment-guide">
+                <h3>Payment Guide</h3>
+                <p>Please note that the payment amount is based on the current month.</p>
+
+                <ul class="payment-months">
+                    <li><span>November</span> <span>₱2,500</span></li>
+                    <li><span>December</span> <span>₱3,000</span></li>
+                    <li><span>February 1–19</span> <span>₱3,800</span></li>
+                    <li><span>February 20</span> <span>₱5,000</span></li>
+                </ul>
+
+                <p>Kindly send your payment to the Union Bank account using the QR code above.</p>
+
+                <div class="payment-info">
+
+                    <!-- QR Code (Smaller now) -->
+                    <div class="qr-code">
+                        <img src="qr code.png" alt="Union Bank QR Code">
+                    </div>
+
+                    <!-- Payment Details -->
+                    <ul>
+                        <li><strong>Bank:</strong> Union Bank of the Philippines </li>
+                        <li><strong>Account Name:</strong> Maria Corazon J. Dorado or Reniegin L. Pinga </li>
+                        <li><strong>Account Number:</strong> 1024 0002 0795 </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- Proof of Payment -->
+<div class="proof-of-payment">
+    <label for="paymentProof">Proof of Payment <span>*</span></label>
+    <div class="drop-zone" id="dropZone">
+        <p><strong>Drag and drop files here</strong></p>
+        <p>Max file size: 2MB</p>
+        <p>File format: .jpg, .jpeg, .png</p>
+        <p>or</p>
+        <button type="button" id="browseFiles">Browse Files</button>
+        <input type="file" id="paymentProof" name="paymentProof" accept=".jpg,.jpeg,.png" hidden>
+    </div>
+</div>
+
+
+                <button type="submit" class="register-btn">Register</button>
+
+        </div>
+    </div>
+
+    <script src="reg.js"></script>
+</body>
+</html>
