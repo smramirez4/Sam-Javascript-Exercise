@@ -7,7 +7,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="reg.css">
 </head>
 <body>
@@ -79,32 +78,33 @@
                 <h3>Payment Guide</h3>
                 <p>Please note that the payment amount is based on the current month.</p>
 
-                <ul class="payment-months">
-                    <li><span>November</span> <span>₱2,500</span></li>
-                    <li><span>December</span> <span>₱3,000</span></li>
-                    <li><span>February 1–19</span> <span>₱3,800</span></li>
-                    <li><span>February 20</span> <span>₱5,000</span></li>
-                </ul>
+                    <ul class="payment-months">
+    <li class="current-month"><span>November</span> <span>₱2,500</span></li>
+    <li><span>December</span> <span>₱3,000</span></li>
+    <li><span>February 1–19</span> <span>₱3,800</span></li>
+    <li><span>February 20</span> <span>₱5,000</span></li>
+</ul>
+
+
 
                 <p>Kindly send your payment to the Union Bank account using the QR code above.</p>
 
                 <div class="payment-info">
+    <!-- QR Code -->
+    <div class="qr-code">
+        <img src="qr code.png" alt="Union Bank QR Code">
+    </div>
 
-                    <!-- QR Code (Smaller now) -->
-                    <div class="qr-code">
-                        <img src="qr code.png" alt="Union Bank QR Code">
-                    </div>
+    <!-- Payment Details -->
+    <div class="payment-details">
+        <ul>
+            <li><strong>Bank:</strong> Union Bank of the Philippines</li>
+            <li><strong>Account Name:</strong> Maria Corazon J. Dorado or Reniegin L. Pinga</li>
+            <li><strong>Account Number:</strong> 1024 0002 0795</li>
+        </ul>
+    </div>
+</div>
 
-                    <!-- Payment Details -->
-                    <ul>
-                        <li><strong>Bank:</strong> Union Bank of the Philippines </li>
-                        <li><strong>Account Name:</strong> Maria Corazon J. Dorado or Reniegin L. Pinga </li>
-                        <li><strong>Account Number:</strong> 1024 0002 0795 </li>
-                    </ul>
-
-                </div>
-
-            </div>
 
             <!-- Proof of Payment -->
 <div class="proof-of-payment">
@@ -119,12 +119,14 @@
     </div>
 </div>
 
-
-                <button type="submit" class="register-btn">Register</button>
-
         </div>
+
+        <button type="submit" class="register-btn">Register</button>
+
     </div>
 
+
+    
     <script src="reg.js"></script>
 </body>
 </html>
